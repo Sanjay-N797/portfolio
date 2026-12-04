@@ -36,7 +36,7 @@ document.addEventListener("DOMContentLoaded", () => {
     let resetTimer = null;
 
     copyEmailBtn.addEventListener("click", async () => {
-      const email = copyEmailBtn.dataset.email || "sanjayleet45@gmail.com";
+      const email = copyEmailBtn.dataset.email || "sanjaynandhakumar46@gmail.com";
       let copied = false;
 
       if (navigator.clipboard && window.isSecureContext) {
